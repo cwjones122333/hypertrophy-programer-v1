@@ -1,0 +1,683 @@
+:root {
+  font-family:
+    Inter,
+    ui-sans-serif,
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "SF Pro Display",
+    sans-serif;
+  color: #f5f5f5;
+  background: #0b0b0d;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  background: #0b0b0d;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+}
+
+button:disabled {
+  cursor: not-allowed;
+}
+
+.app {
+  min-height: 100vh;
+  background:
+    radial-gradient(
+      circle at top right,
+      #24242a 0,
+      transparent 32rem
+    ),
+    #0b0b0d;
+  padding-bottom: 90px;
+}
+
+/* ============================================================
+HEADER
+============================================================ */
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 28px 20px 18px;
+  border-bottom: 1px solid #242428;
+}
+
+.eyebrow,
+.card-label {
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  color: #8d8d96;
+}
+
+.header h1 {
+  margin: 5px 0 0;
+  font-size: 30px;
+  letter-spacing: -0.04em;
+}
+
+.status-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #62d98b;
+  box-shadow: 0 0 12px #62d98b;
+}
+
+/* ============================================================
+CONTENT
+============================================================ */
+
+.content {
+  max-width: 700px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* ============================================================
+CARDS
+============================================================ */
+
+.hero-card {
+  padding: 24px;
+  border: 1px solid #29292f;
+  border-radius: 22px;
+  background: #151519;
+  box-shadow:
+    0 15px 50px rgba(0, 0, 0, 0.25);
+}
+
+.hero-card h2 {
+  margin: 8px 0 8px;
+  font-size: 25px;
+  letter-spacing: -0.03em;
+}
+
+.hero-card p {
+  margin: 0 0 22px;
+  line-height: 1.5;
+  color: #9d9da6;
+}
+
+/* ============================================================
+READINESS
+============================================================ */
+
+.readiness-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.readiness-card {
+  min-height: 100px;
+  padding: 16px;
+  border: 1px solid #303037;
+  border-radius: 16px;
+  background: #1c1c21;
+  text-align: left;
+  cursor: pointer;
+}
+
+.readiness-card span,
+.readiness-card small {
+  display: block;
+  color: #96969f;
+}
+
+.readiness-card strong {
+  display: block;
+  margin: 8px 0 3px;
+  font-size: 28px;
+}
+
+/* ============================================================
+BUTTONS
+============================================================ */
+
+.primary-button {
+  width: 100%;
+  padding: 16px;
+  border: 0;
+  border-radius: 14px;
+  background: #f5f5f5;
+  color: #0b0b0d;
+  font-weight: 800;
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    opacity 0.15s ease;
+}
+
+.primary-button:hover {
+  transform: translateY(-1px);
+}
+
+.primary-button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+  transform: none;
+}
+
+/* ============================================================
+SECTIONS
+============================================================ */
+
+.section {
+  margin-top: 26px;
+}
+
+.section-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 10px;
+}
+
+.section-heading h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.section-heading span {
+  color: #777780;
+}
+
+/* ============================================================
+EMPTY CARD
+============================================================ */
+
+.empty-card {
+  padding: 20px;
+  border: 1px dashed #303037;
+  border-radius: 16px;
+  color: #9999a2;
+}
+
+.empty-card strong {
+  color: #e7e7eb;
+}
+
+.empty-card p {
+  margin: 7px 0 0;
+}
+
+/* ============================================================
+GENERAL VOLUME GRID
+============================================================ */
+
+.volume-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+
+.volume-card {
+  padding: 15px;
+  border: 1px solid #29292f;
+  border-radius: 15px;
+  background: #151519;
+}
+
+.volume-card span,
+.volume-card small {
+  display: block;
+}
+
+.volume-card span {
+  font-weight: 650;
+}
+
+.volume-card strong {
+  display: block;
+  margin-top: 7px;
+  font-size: 27px;
+}
+
+.volume-card small {
+  color: #777780;
+}
+
+/* ============================================================
+MESOCYCLE NAME
+============================================================ */
+
+.mesocycle-name-input {
+  width: 100%;
+  margin: 12px 0;
+  padding: 0;
+  border: 0;
+  outline: none;
+  background: transparent;
+  color: #f5f5f5;
+  font-size: 25px;
+  font-weight: 750;
+  letter-spacing: -0.03em;
+}
+
+.mesocycle-name-input::placeholder {
+  color: #777780;
+}
+
+/* ============================================================
+MESOCYCLE DURATION
+============================================================ */
+
+.selection-button {
+  min-height: 56px;
+  border: 1px solid #303037;
+  border-radius: 15px;
+  background: #151519;
+  color: #b5b5bd;
+  font-size: 14px;
+  font-weight: 750;
+  cursor: pointer;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease,
+    color 0.15s ease,
+    transform 0.15s ease;
+}
+
+.selection-button:hover {
+  border-color: #55555e;
+  color: #f5f5f5;
+}
+
+.selection-button.selected {
+  border-color: #f5f5f5;
+  background: #f5f5f5;
+  color: #0b0b0d;
+  box-shadow:
+    0 5px 18px rgba(0, 0, 0, 0.3);
+}
+
+/* ============================================================
+PRIORITY MUSCLE SELECTION
+============================================================ */
+
+/*
+ * The muscle name in the React markup is a raw text node,
+ * not a <span>. Therefore the previous grid rules could not
+ * reliably control its position.
+ *
+ * This layout uses the button itself as a flex container and
+ * positions the + / ✓ indicator independently.
+ */
+
+.muscle-option {
+  position: relative;
+  min-height: 78px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 13px 58px 13px 14px;
+  border: 1px solid #303037;
+  border-radius: 16px;
+  background: #151519;
+  text-align: left;
+  cursor: pointer;
+  overflow: hidden;
+  transition:
+    border-color 0.15s ease,
+    background 0.15s ease,
+    opacity 0.15s ease,
+    transform 0.15s ease;
+}
+
+/*
+ * The raw muscle name becomes an anonymous flex item.
+ * These rules ensure it cannot collide with the type label.
+ */
+
+.muscle-option {
+  color: #e7e7eb;
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.25;
+}
+
+.muscle-option:hover:not(:disabled) {
+  border-color: #55555e;
+  background: #1b1b20;
+  transform: translateY(-1px);
+}
+
+.muscle-option > small {
+  display: block;
+  margin-top: 5px;
+  color: #777780;
+  font-size: 10px;
+  font-weight: 750;
+  line-height: 1.2;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+}
+
+.muscle-option > strong {
+  position: absolute;
+  top: 50%;
+  right: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid #393940;
+  color: #85858e;
+  font-size: 18px;
+  transform: translateY(-50%);
+  transition:
+    background 0.15s ease,
+    color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+/* ============================================================
+SELECTED MUSCLE
+============================================================ */
+
+.muscle-option.selected {
+  border-color: #f5f5f5;
+  background:
+    linear-gradient(
+      145deg,
+      #303037 0%,
+      #202025 100%
+    );
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.04),
+    0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+.muscle-option.selected {
+  color: #ffffff;
+}
+
+.muscle-option.selected > small {
+  color: #bcbcc4;
+}
+
+.muscle-option.selected > strong {
+  border-color: #f5f5f5;
+  background: #f5f5f5;
+  color: #0b0b0d;
+  font-size: 16px;
+}
+
+/* ============================================================
+DISABLED MUSCLES
+============================================================ */
+
+.muscle-option:disabled:not(.selected) {
+  opacity: 0.28;
+  border-color: #242429;
+  background: #111114;
+  transform: none;
+}
+
+.muscle-option:disabled:not(.selected) {
+  color: #777780;
+}
+
+.muscle-option:disabled:not(.selected) > small {
+  color: #55555d;
+}
+
+.muscle-option:disabled:not(.selected) > strong {
+  border-color: #29292f;
+  color: #55555d;
+}
+
+/* ============================================================
+MESOCYCLE VOLUME SECTION
+============================================================ */
+
+.mesocycle-volume-row {
+  display: grid;
+  grid-template-columns:
+    minmax(0, 1fr)
+    auto
+    auto;
+  align-items: center;
+  column-gap: 14px;
+  min-height: 66px;
+  padding: 13px 15px;
+  border: 1px solid #29292f;
+  border-radius: 15px;
+  background: #151519;
+}
+
+.mesocycle-volume-row + .mesocycle-volume-row {
+  margin-top: 8px;
+}
+
+.mesocycle-volume-row strong {
+  min-width: 0;
+  overflow: hidden;
+  color: #e4e4e8;
+  font-size: 14px;
+  font-weight: 750;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.mesocycle-volume-row span {
+  min-width: 52px;
+  color: #aaaab2;
+  font-size: 12px;
+  font-weight: 650;
+  text-align: right;
+  white-space: nowrap;
+}
+
+/* ============================================================
+PRIORITY VOLUME ROW
+============================================================ */
+
+.mesocycle-volume-row.priority {
+  border-color: #65656d;
+  background:
+    linear-gradient(
+      145deg,
+      #24242a 0%,
+      #18181c 100%
+    );
+  box-shadow:
+    inset 3px 0 0 #f5f5f5,
+    0 7px 22px rgba(0, 0, 0, 0.2);
+}
+
+.mesocycle-volume-row.priority strong {
+  color: #ffffff;
+}
+
+.mesocycle-volume-row.priority span {
+  color: #ddddE2;
+}
+
+/* ============================================================
+EDITABLE NUMBER
+============================================================ */
+
+.volume-value-button {
+  color: inherit;
+  background: transparent;
+  border: none;
+  font-size: 28px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.volume-input {
+  width: 70px;
+  padding: 4px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  background: white;
+  color: #111;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: center;
+}
+
+/* ============================================================
+BOTTOM NAV
+============================================================ */
+
+.bottom-nav {
+  position: fixed;
+  z-index: 10;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  padding:
+    8px
+    6px
+    calc(8px + env(safe-area-inset-bottom));
+  border-top: 1px solid #29292f;
+  background: rgba(15, 15, 18, 0.94);
+  backdrop-filter: blur(20px);
+}
+
+.nav-button {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  padding: 8px 2px;
+  border: 0;
+  background: transparent;
+  color: #73737c;
+  font-size: 10px;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.nav-icon {
+  font-size: 17px;
+}
+
+.nav-button.active {
+  color: #f5f5f5;
+}
+
+/* ============================================================
+RESPONSIVE
+============================================================ */
+
+@media (min-width: 600px) {
+  .content {
+    padding-top: 30px;
+  }
+
+  .volume-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .muscle-option {
+    min-height: 82px;
+  }
+}
+
+/* ============================================================
+SMALL PHONE OPTIMIZATION
+============================================================ */
+
+@media (max-width: 420px) {
+  .content {
+    padding: 16px;
+  }
+
+  .hero-card {
+    padding: 20px;
+  }
+
+  .mesocycle-volume-row {
+    grid-template-columns:
+      minmax(0, 1fr)
+      auto
+      auto;
+    column-gap: 8px;
+    padding: 12px;
+  }
+
+  .mesocycle-volume-row strong {
+    grid-column: 1;
+    grid-row: 1;
+    font-size: 13px;
+  }
+
+  .mesocycle-volume-row span {
+    grid-column: auto;
+    grid-row: 1;
+    min-width: 46px;
+    font-size: 11px;
+    text-align: right;
+  }
+
+  .muscle-option {
+    min-height: 72px;
+    padding: 11px 54px 11px 12px;
+  }
+
+  .muscle-option > strong {
+    right: 12px;
+  }
+}
+/* ============================================================
+   DATA MANAGER BUTTONS
+   ============================================================ */
+
+   .data-manager-button {
+    appearance: none;
+    -webkit-appearance: none;
+    width: 100%;
+    padding: 14px;
+    border-radius: 12px;
+    font: inherit;
+    font-weight: 700;
+    cursor: pointer;
+    box-shadow: none;
+    text-shadow: none;
+  }
+  
+  .data-manager-button.export {
+    border: none;
+    background: #111111;
+    color: #ffffff;
+  }
+  
+  .data-manager-button.import {
+    border: 1px solid #393940;
+    background: #151519;
+    color: #f5f5f5;
+  }
+  
+  .data-manager-button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+  button {
+    appearance: none;
+    -webkit-appearance: none;
+  }
